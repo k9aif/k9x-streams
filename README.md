@@ -8,6 +8,12 @@ changed, where it came from (an event stream or the system of record), and any r
 in review, conflicting). Origin states facts; business rules decide. Every event, request and answer is screened by
 k9x Shield.
 
+## Release status (1.0.0)
+
+1.0.0 is the first stable release; the site was labelled Beta before. Stable means: the demo's event and answer
+formats follow k9x Origin in K9-AIF and change only with it; breaking changes need 2.0. No behaviour changed: the
+release removes the Beta label.
+
 ## An agent's three paths
 
 Knowledge comes from the retriever, current truth from k9x Origin, and actions go straight to the systems that own the
